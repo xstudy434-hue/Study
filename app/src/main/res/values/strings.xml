@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">StudyX</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_timetable">Timetable</string>
+    <string name="nav_homework">Homework</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_exams">Exams</string>
+    <string name="nav_reminders">Reminders</string>
+    <string name="nav_profile">Profile</string>
+    <string name="cd_studyx_logo">StudyX logo</string>
+    <string name="cd_student_avatar">Student profile avatar</string>
+    <string name="cd_hero_banner">StudyX study dashboard banner</string>
+    <string name="cd_empty_illustration">Open notebook illustration</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_add">Add new item</string>
+    <string name="cd_edit">Edit</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_clear">Clear</string>
+    <string name="cd_notifications">Reminders</string>
+    <string name="cd_settings">Profile and settings</string>
+    <string name="cd_share">Share note</string>
+    <string name="cd_pin">Pin note</string>
+</resources>

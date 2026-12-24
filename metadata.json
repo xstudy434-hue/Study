@@ -1,0 +1,6 @@
+{
+  "name": "StudyX",
+  "description": "Modern student productivity app with dashboard, weekly timetable, homework manager, notes, reminders, exam tracker, and personal settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
